@@ -7,6 +7,7 @@ Windows 11 and PowerShell 7 are preferred; Windows PowerShell 5.1 is supported. 
 ## Pages
 
 - [Command-Line Reference](Command-Line-Reference) – every script, switch, parameter, menu entry and exit code
+- [Graphical Interface](Graphical-Interface) – the `Start-DevSetupGui.ps1` window
 - [Backup and Restore](Backup-and-Restore) – step-by-step workflow for the old and the new machine
 - [Configuration Capture](Configuration-Capture) – WSL, Oh My Posh, WinML and mapped config files
 - [PowerShell Profile and Modules](PowerShell-Profile-and-Modules) – migration, module handling, OneDrive inspection

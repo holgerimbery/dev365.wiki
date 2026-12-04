@@ -107,6 +107,12 @@ Applies only a fixed list of Windows 11 settings (file extensions, hidden files,
 
 ---
 
+## `Start-DevSetupGui.ps1`
+
+Windows GUI front end; see [Graphical Interface](Graphical-Interface). Parameter: `-Root <path>` (initial data folder).
+
+---
+
 ## `Test-Toolkit.ps1`
 
 Runs the offline Pester 5 tests. No parameters. Exit code `1` if any test fails. See [Testing](Testing).
